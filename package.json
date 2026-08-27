@@ -1,0 +1,26 @@
+{
+  "name": "daily-review-builder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Content Builder and deck generator for the Daily Review slideshow.",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "seed": "node scripts/seed-library.mjs",
+    "selftest": "node scripts/selftest.mjs \"legacy/Daily_Review_Content_Template2 (6).xlsx\"",
+    "test:workbook": "node scripts/test-workbook.mjs",
+    "test": "node scripts/selftest.mjs \"legacy/Daily_Review_Content_Template2 (6).xlsx\" && node scripts/test-workbook.mjs && node scripts/test-rows.mjs",
+    "import": "node scripts/import-library.mjs",
+    "test:rows": "node scripts/test-rows.mjs"
+  },
+  "devDependencies": {
+    "pptxgenjs": "^3.12.0",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4"
+  }
+}
